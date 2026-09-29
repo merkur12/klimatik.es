@@ -2172,8 +2172,10 @@
             requestAnimationFrame(drawSystem);
         }
 
-        window.onload = function() {
+         window.onload = function() {
             dilDegistir('es');
+            sifirlaPratik();         // Pratik motoru sıfırlar ve hazırlar
+            sekmeDegistir('pratik');  // Sayfa açılışında Pratik motoru aktif yapar
             yapiTipiDegisti();
             isiticiCihazDegisti();
             cevrimaModuDegistir('sogutma');
